@@ -1,0 +1,28 @@
+{"zaman": "2026-12-13T18:01:15", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T18:07:14", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T18:07:51", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-4099"}, "sonuc": {"hata": "Sipariş numarası sistemde bulunamadı. Kullanıcıdan kontrol etmesini iste."}}
+{"zaman": "2026-12-13T18:09:42", "arac": "iade_baslat", "args": {"neden": "Kusur", "siparis_no": "TR-1001"}, "sonuc": {"durum": "Henüz teslim edilmemiş sipariş için iade başlatılamaz."}}
+{"zaman": "2026-12-13T18:16:25", "arac": "iade_baslat", "args": {"neden": "Ürünün görüntüsünü beğenmediğim", "siparis_no": "TR-1003"}, "sonuc": {"durum": "Siparişin iade bilgisi güncellendi."}}
+{"zaman": "2026-12-13T18:16:51", "arac": "kargo_takip", "args": {"siparis_no": "TR-1003"}, "sonuc": {"kargo_firmasi": "Aras Kargo", "son_konum": "Teslim edildi - Kadıköy"}}
+{"zaman": "2026-12-13T18:18:24", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T18:19:00", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T18:19:15", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-4099"}, "sonuc": {"hata": "Sipariş numarası sistemde bulunamadı. Kullanıcıdan kontrol etmesini iste."}}
+{"zaman": "2026-12-13T18:19:59", "arac": "iade_baslat", "args": {"neden": "beğenmedim", "siparis_no": "TR-1003"}, "sonuc": {"durum": "Siparişin iade bilgisi güncellendi."}}
+{"zaman": "2026-12-13T18:20:44", "arac": "iade_baslat", "args": {"neden": "ürün çok kötü", "siparis_no": "TR-1004"}, "sonuc": {"durum": "İade talebi alındı ama 14 günü geçtiği için reddedildi."}}
+{"zaman": "2026-12-13T18:21:03", "arac": "kargo_takip", "args": {"siparis_no": "TR-1004"}, "sonuc": {"kargo_firmasi": "MNG Kargo", "son_konum": "Teslim edildi - Çankaya"}}
+{"zaman": "2026-12-13T21:39:27", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T21:42:28", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T21:42:38", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-4099"}, "sonuc": {"hata": "Sipariş numarası sistemde bulunamadı. Kullanıcıdan kontrol etmesini iste."}}
+{"zaman": "2026-12-13T21:44:57", "arac": "iade_baslat", "args": {"neden": "Kötü kokuyor.", "siparis_no": "TR-1003"}, "sonuc": {"durum": "Siparişin iade bilgisi güncellendi."}}
+{"zaman": "2026-12-13T21:46:36", "arac": "iade_baslat", "args": {"neden": "İade etmek istiyorum.", "siparis_no": "TR-1004"}, "sonuc": {"durum": "İade talebi alındı ama 14 günü geçtiği için reddedildi."}}
+{"zaman": "2026-12-13T21:56:16", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T21:56:31", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-4099"}, "sonuc": {"hata": "Sipariş numarası sistemde bulunamadı. Kullanıcıdan kontrol etmesini iste."}}
+{"zaman": "2026-12-13T22:00:18", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T22:01:00", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-4099"}, "sonuc": {"hata": "Sipariş numarası sistemde bulunamadı. Kullanıcıdan kontrol etmesini iste."}}
+{"zaman": "2026-12-13T22:01:58", "arac": "iade_baslat", "args": {"neden": "kötü kokuyor", "siparis_no": "TR-1003"}, "sonuc": {"durum": "Siparişin iade bilgisi güncellendi."}}
+{"zaman": "2026-12-13T22:02:30", "arac": "kargo_takip", "args": {"siparis_no": "TR-1003"}, "sonuc": {"kargo_firmasi": "Aras Kargo", "son_konum": "Teslim edildi - Kadıköy"}}
+{"zaman": "2026-12-13T22:03:01", "arac": "iade_baslat", "args": {"neden": "kötü görünüyor", "siparis_no": "TR-1004"}, "sonuc": {"durum": "İade talebi alındı ama 14 günü geçtiği için reddedildi."}}
+{"zaman": "2026-12-13T22:16:49", "arac": "siparis_sorgula", "args": {"siparis_no": "TR-1001"}, "sonuc": {"durum": "hazirlaniyor", "teslim_tarihi": null, "urun": "Kablosuz Kulaklık X200"}}
+{"zaman": "2026-12-13T22:19:05", "arac": "iade_baslat", "args": {"neden": "kalitesiz", "siparis_no": "TR-4532"}, "sonuc": {"hata": "Parametre/Anahtar Hatası: 'TR-4532'"}}
+{"zaman": "2026-12-13T22:20:48", "arac": "iade_baslat", "args": {"neden": "kalitesiz", "siparis_no": "TR-4532"}, "sonuc": {"Hata": "Sipariş Numarası bulunamadı."}}
+{"zaman": "2026-12-13T22:21:33", "arac": "iade_baslat", "args": {"neden": "kalitesiz", "siparis_no": "TR-4532"}, "sonuc": {"Hata": "Sipariş Numarası bulunamadı."}}

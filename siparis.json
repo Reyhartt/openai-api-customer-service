@@ -1,0 +1,84 @@
+{
+  "siparisler": {
+    "TR-1001": {
+      "siparis_no": "TR-1001",
+      "urun": "Kablosuz Kulaklık X200",
+      "durum": "hazirlaniyor",
+      "siparis_tarihi": "2026-12-11",
+      "teslim_tarihi": null,
+      "iade_durumu": null
+    },
+    "TR-1002": {
+      "siparis_no": "TR-1002",
+      "urun": "Akıllı Saat S5",
+      "durum": "kargoda",
+      "siparis_tarihi": "2026-12-08",
+      "teslim_tarihi": null,
+      "iade_durumu": null
+    },
+    "TR-1003": {
+      "siparis_no": "TR-1003",
+      "urun": "Koşu Ayakkabısı Pro",
+      "durum": "teslim_edildi",
+      "siparis_tarihi": "2026-12-03",
+      "teslim_tarihi": "2026-12-07",
+      "iade_durumu": "kötü kokuyor"
+    },
+    "TR-1004": {
+      "siparis_no": "TR-1004",
+      "urun": "Laptop Çantası 15.6\"",
+      "durum": "teslim_edildi",
+      "siparis_tarihi": "2026-11-18",
+      "teslim_tarihi": "2026-11-22",
+      "iade_durumu": null
+    },
+    "TR-1005": {
+      "siparis_no": "TR-1005",
+      "urun": "Mekanik Klavye K87",
+      "durum": "teslim_edildi",
+      "siparis_tarihi": "2026-11-25",
+      "teslim_tarihi": "2026-11-29",
+      "iade_durumu": null
+    },
+    "TR-1006": {
+      "siparis_no": "TR-1006",
+      "urun": "Termos Bardak 500ml",
+      "durum": "teslim_edildi",
+      "siparis_tarihi": "2026-12-01",
+      "teslim_tarihi": "2026-12-05",
+      "iade_durumu": "iade_talebi_acildi"
+    }
+  },
+  "kargolar": {
+    "TR-1002": {
+      "kargo_firmasi": "Yurtiçi Kargo",
+      "takip_no": "YK884201937",
+      "son_konum": "İstanbul Anadolu Aktarma Merkezi",
+      "son_guncelleme": "2026-12-12 08:40"
+    },
+    "TR-1003": {
+      "kargo_firmasi": "Aras Kargo",
+      "takip_no": "AR552019384",
+      "son_konum": "Teslim edildi - Kadıköy",
+      "son_guncelleme": "2026-12-07 14:15"
+    },
+    "TR-1004": {
+      "kargo_firmasi": "MNG Kargo",
+      "takip_no": "MN119283746",
+      "son_konum": "Teslim edildi - Çankaya",
+      "son_guncelleme": "2026-11-22 11:30"
+    },
+    "TR-1005": {
+      "kargo_firmasi": "Aras Kargo",
+      "takip_no": "AR552077121",
+      "son_konum": "Teslim edildi - Konak",
+      "son_guncelleme": "2026-11-29 16:05"
+    },
+    "TR-1006": {
+      "kargo_firmasi": "Yurtiçi Kargo",
+      "takip_no": "YK884150062",
+      "son_konum": "Teslim edildi - Nilüfer",
+      "son_guncelleme": "2026-12-05 10:20"
+    }
+  }
+}
